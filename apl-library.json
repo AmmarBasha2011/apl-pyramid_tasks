@@ -1,0 +1,20 @@
+{
+  "name": "pyramid_tasks",
+  "package": "pyramid-tasks",
+  "version": "1.0.0",
+  "title": "مكتبة pyramid_tasks للغة APL",
+  "description": "مكتبة pyramid_tasks للغة APL. كلمات عربية للغة APL تلف حزمة pyramid_tasks.",
+  "entry": "pyramid_tasks_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyramid-tasks"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyramid_tasks"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyramid_tasks"
+}

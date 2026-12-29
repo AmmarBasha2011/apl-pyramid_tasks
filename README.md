@@ -1,3 +1,5 @@
+Last updated: 2026-12-28
+
 # مكتبة pyramid_tasks للغة APL
 
 مكتبة pyramid_tasks للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyramid_tasks`.
